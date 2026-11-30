@@ -131,6 +131,11 @@ a:hover{color:#712821}
 .hv3:hover,.hv3:focus-visible{background:#F7F4ED !important;color:#2A1D1B !important}
 .hv4:hover,.hv4:focus-visible{border-color:#F7F4ED !important;color:#F7F4ED !important}
 a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+details.legal>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;color:#EBD9B0;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+details.legal>summary::-webkit-details-marker{display:none}
+details.legal>summary::after{content:"+";font-size:16px;text-decoration:none;display:inline-block}
+details.legal[open]>summary::after{content:"\2212"}
+details.legal>summary:focus-visible{outline:2px solid #EBD9B0;outline-offset:4px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Laura Nägeli","url":"https://lauranaegeli.ch/","image":"https://lauranaegeli.ch/laura-naegeli.jpg","jobTitle":["Gemeinderätin Güttingen","Leitung Produktmanagement"],"worksFor":{"@type":"Organization","name":"e-mergency AG"},"address":{"@type":"PostalAddress","addressLocality":"Güttingen","postalCode":"8594","addressCountry":"CH"},"sameAs":["https://www.linkedin.com/in/lauranaegeli/"]}
@@ -275,16 +280,21 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
   </section>
 
   <footer style="background:#561D18;color:#F0D9D3;padding:40px clamp(22px,6vw,80px)">
-    <div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;font-size:15px;line-height:1.6">
-      <div style="display:flex;flex-direction:column;gap:6px">
-        <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#EBD9B0;font-weight:600">Impressum</span>
-        <address style="font-style:normal">Laura Nägeli<br>Hornbachstrasse 11<br>8594 Güttingen</address>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:6px;flex:1 1 320px;max-width:520px">
-        <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#EBD9B0;font-weight:600">Datenschutz</span>
-        <p style="margin:0">Diese Website setzt keine Cookies und verwendet keine Statistik- oder Trackingdienste. Sie wird bei GitHub, Inc. (USA) gehostet. GitHub speichert beim Aufruf technisch notwendige Zugriffsdaten wie die IP-Adresse, um die Seite auszuliefern und abzusichern. Wenn Sie mir per E-Mail schreiben, verwende ich Ihre Angaben nur, um Ihr Anliegen zu beantworten. Auskunft und Löschung: laura.naegeli@bluewin.ch</p>
-      </div>
-      <span style="align-self:flex-end">Gemeinderätin Güttingen</span>
+    <div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px;font-size:15px;line-height:1.6">
+      <details class="legal" style="flex:1 1 320px">
+        <summary>Impressum und Datenschutz</summary>
+        <div style="display:flex;flex-wrap:wrap;gap:24px 56px;margin-top:20px">
+          <div style="display:flex;flex-direction:column;gap:6px">
+            <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#EBD9B0;font-weight:600">Impressum</span>
+            <address style="font-style:normal">Laura Nägeli<br>Hornbachstrasse 11<br>8594 Güttingen</address>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:6px;flex:1 1 320px;max-width:520px">
+            <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#EBD9B0;font-weight:600">Datenschutz</span>
+            <p style="margin:0">Diese Website setzt keine Cookies und verwendet keine Statistik- oder Trackingdienste. Sie wird bei GitHub, Inc. (USA) gehostet. GitHub speichert beim Aufruf technisch notwendige Zugriffsdaten wie die IP-Adresse, um die Seite auszuliefern und abzusichern. Wenn Sie mir per E-Mail schreiben, verwende ich Ihre Angaben nur, um Ihr Anliegen zu beantworten. Auskunft und Löschung: laura.naegeli@bluewin.ch</p>
+          </div>
+        </div>
+      </details>
+      <span>Gemeinderätin Güttingen</span>
     </div>
   </footer>
 
